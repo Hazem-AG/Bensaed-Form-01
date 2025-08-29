@@ -335,16 +335,7 @@ body {
   position: relative;
 }
 
-.section-title::after {
-  content: '';
-  position: absolute;
-  bottom: -0.75rem;
-  right: 0;
-  width: 3rem;
-  height: 0.1875rem;
-  background: var(--gradient-primary);
-  border-radius: 0.1875rem;
-}
+
 
 .section-step {
   margin-right: auto;
